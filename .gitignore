@@ -1,0 +1,48 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+# Built application files
+*.apk
+*.ap_
+
+# Files for the ART/Dalvik VM
+*.dex
+
+# Generated files
+bin/
+gen/
+out/
+build/
+.gradle/
+
+.idea/
+
+captures/
+crashlytics.properties
+google-services.json
+
+# Gradle files
+.idea/caches
+.idea/modules.xml
+.idea/codeStyles
+.idea/gradle.xml
+.idea/jarRepositories.xml
+.idea/vcs.xml
+
+# Keystore files
+*.keystore
+
+# External native build folder (if using NDK)
+.cxx/
